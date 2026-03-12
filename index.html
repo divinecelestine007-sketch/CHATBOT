@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>President of India | AI Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-landmark"></i>
+                <h2>Sample Questions</h2>
+            </div>
+            <div class="scroll-area">
+                <ul class="question-list">
+                    <li onclick="setQuestion('Who was the first President of India?')">Who was the first President of India?</li>
+                    <li onclick="setQuestion('Tell me about Dr Rajendra Prasad')">Tell me about Dr Rajendra Prasad</li>
+                    <li onclick="setQuestion('Who is the Missile Man of India?')">Who is the Missile Man of India?</li>
+                    <li onclick="setQuestion('Who was the President of India in 2015?')">Who was the President of India in 2015?</li>
+                    <li onclick="setQuestion('Who is the current President of India?')">Who is the current President of India?</li>
+                </ul>
+
+                <div class="sidebar-header mt-4">
+                    <i class="fas fa-history"></i>
+                    <h2>Chronology</h2>
+                </div>
+                <ul class="president-list">
+                    <li><span class="year">1950–1962</span> Dr Rajendra Prasad</li>
+                    <li><span class="year">1962–1967</span> Dr S. Radhakrishnan</li>
+                    <li><span class="year">1967–1969</span> Dr Zakir Hussain</li>
+                    <li><span class="year">1969–1974</span> V. V. Giri</li>
+                    <li><span class="year">1974–1977</span> Fakhruddin Ali Ahmed</li>
+                    <li><span class="year">1977–1982</span> Neelam Sanjiva Reddy</li>
+                    <li><span class="year">1982–1987</span> Gyani Zail Singh</li>
+                    <li><span class="year">1987–1992</span> R. Venkataraman</li>
+                    <li><span class="year">1992–1997</span> Shankar Dayal Sharma</li>
+                    <li><span class="year">1997–2002</span> K. R. Narayanan</li>
+                    <li><span class="year">2002–2007</span> Dr A. P. J. Abdul Kalam</li>
+                    <li><span class="year">2007–2012</span> Pratibha Patil</li>
+                    <li><span class="year">2012–2017</span> Pranab Mukherjee</li>
+                    <li><span class="year">2017–2022</span> Ram Nath Kovind</li>
+                    <li><span class="year">2022–Pres.</span> Droupadi Murmu</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- MAIN CHAT INTERFACE -->
+        <main class="chat-interface">
+            <header class="chat-header">
+                <div class="bot-info">
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="bot-details">
+                        <h1>President of India AI</h1>
+                        <span class="status">Online Assistant</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" title="Clear Chat" onclick="clearChat()"><i class="fas fa-trash-alt"></i></button>
+                </div>
+            </header>
+
+            <div id="chatbox" class="chat-messages">
+                <!-- Messages will appear here -->
+                <div class="message bot">
+                    <div class="message-content">
+                        Hello! I am your AI assistant for information regarding the Presidents of India. How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <input type="text" id="userInput" placeholder="Ask about any President of India..." autocomplete="off">
+                    <button id="sendBtn" onclick="sendMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
